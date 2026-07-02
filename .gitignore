@@ -1,0 +1,29 @@
+# Built artifacts
+**/build/
+*.apk
+*.aar
+*.ap_
+
+# Files for the ART/JVM
+*.class
+
+# Android Studio Local Config
+local.properties
+.navigation/
+.gradle/
+.idea/
+*.iml
+.DS_Store
+
+# Log files
+*.log
+
+# Generated files
+captures/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Temporary conflict resolver script
+fix_conflicts.ps1
